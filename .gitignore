@@ -1,0 +1,29 @@
+# IDE & System files
+.idea/
+.vscode/
+*.swp
+*.iml
+.DS_Store
+Thumbs.db
+
+# Backend (Spring Boot)
+**/target/
+**/.mvn/wrapper/maven-wrapper.jar
+**/mvnw
+**/mvnw.cmd
+**/src/main/resources/application.properties
+**/src/main/resources/application.yml
+
+# Frontend (React/Vite)
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/*.local
+**/.env*
+
+# Logs
+*.log
+npm-debug.log*
+
+# Docker
+.docker/
